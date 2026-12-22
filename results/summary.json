@@ -1,0 +1,37 @@
+{
+  "funnel": {
+    "All reviews in dataset": 85150,
+    "Posted 20 Aug to 13 Oct 2026": 57661,
+    "Rated 1 or 2 stars": 8891,
+    "Five words or longer": 5877
+  },
+  "star_mix_percent": {
+    "4 or 5 stars": 80.98021192833977,
+    "3 stars": 3.6003537919911204,
+    "1 or 2 stars": 15.419434279669101
+  },
+  "reviews_per_app": {
+    "BHIM": 1801,
+    "Google Pay": 924,
+    "Paytm": 1577,
+    "PhonePe": 1575
+  },
+  "n_total": 5877,
+  "n_usability": 2619,
+  "n_technical": 817,
+  "n_policy": 745,
+  "n_unclear": 1696,
+  "chi_square": {
+    "chi2": 546.2252650235807,
+    "dof": 21,
+    "p": 3.1254878071365004e-102,
+    "cramers_v": 0.26366805494816825,
+    "min_expected": 12.390607101947309
+  },
+  "theme_check": {
+    "n": 2992,
+    "agreement": 0.615975935828877,
+    "by_chance": 0.1529682987074266,
+    "their_theme_mentioned_anywhere": 0.7082219251336899
+  }
+}

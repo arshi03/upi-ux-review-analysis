@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Redesigned screens</title><style>
+*{box-sizing:border-box;margin:0}body{font-family:"Liberation Sans",Arial,sans-serif;color:#191919;background:#fff}
+#w{display:grid;grid-template-columns:repeat(4,270px);gap:16px;padding:8px;width:1144px}
+h3{font-size:17px;margin-bottom:8px;text-align:center}.pair{grid-column:span 2;font-size:19px;font-weight:700;text-align:center;border-bottom:2px solid #257de0;padding-bottom:6px}
+.p{border:2px solid #444;border-radius:24px;height:462px;padding:16px;display:flex;flex-direction:column;gap:11px;font-size:16px;line-height:1.3}
+.bar{font-weight:700;font-size:18px;border-bottom:1px solid #ddd;padding-bottom:9px}
+.c{margin:auto;text-align:center}.g{color:#5b5b5b}.big{font-size:26px;font-weight:700}
+.btn{border-radius:10px;padding:10px;text-align:center;font-weight:700;border:1.5px solid #257de0;color:#1a62b5}.f{background:#1d6fd0;color:#fff}
+.otp{display:flex;gap:7px;justify-content:center}.otp i{width:33px;height:40px;border:1.5px solid #666;border-radius:7px}
+.box{background:#eef5fd;border-radius:10px;padding:10px}.st{display:flex;gap:9px}.d{flex:none;width:21px;height:21px;border-radius:50%;background:#1d6fd0;color:#fff;font-size:13px;text-align:center;line-height:21px}.d.o{background:#fff;border:2px solid #1d6fd0}.sp{width:44px;height:44px;border:5px solid #ddd;border-top-color:#777;border-radius:50%;margin:0 auto 14px}
+.push{margin-top:auto}</style></head><body><div id="w">
+<div class="pair">A. Stuck at login</div><div class="pair">B. Unclear payment status</div>
+<div><h3>Pattern in complaints</h3><div class="p"><div class="bar">Verify number</div><div class="c"><div class="sp"></div>Reading OTP automatically…<br><br><b>Something went wrong.</b><br>Please try again later.</div><div class="btn">OK</div></div></div>
+<div><h3>Redesign</h3><div class="p"><div class="bar">Verify number</div><div><b>We could not read the OTP.</b><br>You can type it yourself.</div><div class="otp"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="box"><b>Still stuck? Check:</b><br>1. Bank SIM is in this phone<br>2. SMS permission is on<br>3. Mobile data is on</div><div class="g">New OTP in 0:24</div><div class="btn f push">Verify</div><div class="btn">Get help with this step</div></div></div>
+<div><h3>Pattern in complaints</h3><div class="p"><div class="bar">Payment</div><div class="c"><div class="sp"></div><div class="big">₹500</div><br><b>Processing…</b></div><div class="btn">Done</div></div></div>
+<div><h3>Redesign</h3><div class="p"><div class="bar">Payment of ₹500</div><div class="st"><span class="d">✓</span><div>Left your bank<br><span class="g">10:42 am</span></div></div><div class="st"><span class="d o"></span><div><b>Waiting for receiver’s bank</b><br><span class="g">Last checked 10:44 am</span></div></div><div class="st"><span class="d o" style="border-color:#aaa"></span><div class="g">Received by Asha Stores</div></div><div class="box"><b>Please do not pay again.</b><br>If this fails, your refund date will appear here.</div><div class="btn f push">Tell me when it is done</div><div class="btn">Report this payment</div></div></div>
+</div></body></html>
