@@ -1,8 +1,12 @@
 # What Bad Reviews Reveal: Usability Problems in India's UPI Payment Apps
 
-Term project, B.Sc. (Honours) Data Science and Artificial Intelligence, IIT Guwahati.
+Term project for the B.Sc. (Honours) in Data Science and Artificial Intelligence, Indian Institute of Technology Guwahati.
 
-**[Open the interactive dashboard](https://USERNAME.github.io/upi-ux-review-analysis/)**
+**Author:** Arshiya Dutta (Roll Number: 23035010681)
+
+**Interactive dashboard:** https://arshi03.github.io/upi-ux-review-analysis/
+
+## What this project shows
 
 This project reads 5,877 low-star Google Play reviews of BHIM, Google Pay, Paytm and PhonePe and asks: which usability problems do unhappy users complain about most, and do the apps differ?
 
